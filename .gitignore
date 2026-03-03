@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# pics-like runtime data (database, thumbnails, CLIP model cache)
+.pics-like/
+*.db
+
+# macOS
+.DS_Store
+
+# JetBrains / VS Code
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/

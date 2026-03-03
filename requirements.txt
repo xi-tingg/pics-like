@@ -1,0 +1,25 @@
+# Core ML / embeddings
+open_clip_torch>=2.24.0
+torch>=2.0.0
+
+# Face recognition (requires dlib; see README for build instructions)
+face_recognition>=1.3.0
+
+# Clustering
+hdbscan>=0.8.33
+
+# Image processing
+Pillow>=10.0.0
+
+# Database
+# (sqlite3 is part of the Python standard library — no extra package needed)
+
+# Similarity ranking
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# UI
+gradio>=4.0.0
+
+# Optional: faster HEIC/HEIF support
+# pillow-heif>=0.13.0
